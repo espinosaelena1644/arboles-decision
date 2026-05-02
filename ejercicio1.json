@@ -1,0 +1,32 @@
+{
+  "name": "Expansión Internacional",
+  "type": "decision",
+  "branches": [
+    {
+      "name": "Expandirse",
+      "type": "chance",
+      "branches": [
+        {
+          "name": "Éxito",
+          "probability": 0.45,
+          "value": 85000
+        },
+        {
+          "name": "Moderado",
+          "probability": 0.35,
+          "value": 25000
+        },
+        {
+          "name": "Fracaso",
+          "probability": 0.20,
+          "value": -40000
+        }
+      ]
+    },
+    {
+      "name": "Mantener",
+      "type": "terminal",
+      "value": 18000
+    }
+  ]
+}

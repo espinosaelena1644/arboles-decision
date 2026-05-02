@@ -1,0 +1,293 @@
+{
+  "SilverDecisions": "1.1.0",
+  "code": "",
+  "expressionsDefinitions": [],
+  "name": "Ejercicio 3 - Investigacion de Consumidores",
+  "trees": [
+    {
+      "data": {
+        "name": "",
+        "type": "decision"
+      },
+      "childEdges": [
+        {
+          "data": {
+            "name": "Realizar estudio",
+            "payoff": "-7000"
+          },
+          "childNode": {
+            "data": {
+              "name": "Resultado estudio",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Favorable",
+                  "payoff": "0",
+                  "probability": "0.65"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Decision (favorable)",
+                    "type": "decision"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Lanzar producto",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Mercado (favorable)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Alta demanda",
+                              "payoff": "140000",
+                              "probability": "0.75"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Alta demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Demanda media",
+                              "payoff": "50000",
+                              "probability": "0.15"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Demanda media",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Baja demanda",
+                              "payoff": "-60000",
+                              "probability": "0.1"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Baja demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "No lanzar",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "No lanzar",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "data": {
+                  "name": "Desfavorable",
+                  "payoff": "0",
+                  "probability": "0.35"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Decision (desfavorable)",
+                    "type": "decision"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Lanzar producto",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Mercado (desfavorable)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Alta demanda",
+                              "payoff": "140000",
+                              "probability": "0.25"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Alta demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Demanda media",
+                              "payoff": "50000",
+                              "probability": "0.35"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Demanda media",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Baja demanda",
+                              "payoff": "-60000",
+                              "probability": "0.4"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Baja demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "No lanzar",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "No lanzar",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "data": {
+            "name": "No realizar estudio",
+            "payoff": "0"
+          },
+          "childNode": {
+            "data": {
+              "name": "Decision sin estudio",
+              "type": "decision"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Lanzar producto",
+                  "payoff": "0"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Mercado (sin estudio)",
+                    "type": "chance"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Alta demanda",
+                        "payoff": "140000",
+                        "probability": "0.575"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Alta demanda",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "Demanda media",
+                        "payoff": "50000",
+                        "probability": "0.22"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Demanda media",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "Baja demanda",
+                        "payoff": "-60000",
+                        "probability": "0.205"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Baja demanda",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "data": {
+                  "name": "No lanzar",
+                  "payoff": "0"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "No lanzar",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "texts": [],
+  "edges": [],
+  "layouts": {
+    "default": {
+      "nodeSize": 22,
+      "edgeSlantWidthMax": 0,
+      "gridHeight": 75,
+      "gridWidth": 150
+    }
+  },
+  "diagramTitle": "Ejercicio 3 - Investigacion de Consumidores",
+  "description": ""
+}

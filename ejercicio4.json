@@ -1,0 +1,224 @@
+{
+  "SilverDecisions": "1.1.0",
+  "code": "",
+  "expressionsDefinitions": [],
+  "name": "Ejercicio 4 - Desarrollo de Software Empresarial",
+  "trees": [
+    {
+      "data": {
+        "name": "",
+        "type": "decision"
+      },
+      "childEdges": [
+        {
+          "data": {
+            "name": "Lanzamiento directo",
+            "payoff": "0"
+          },
+          "childNode": {
+            "data": {
+              "name": "Mercado directo",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Exito comercial",
+                  "payoff": "220000",
+                  "probability": "0.55"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Exito",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Fracaso comercial",
+                  "payoff": "-90000",
+                  "probability": "0.45"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Fracaso",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "data": {
+            "name": "Prueba piloto",
+            "payoff": "-12000"
+          },
+          "childNode": {
+            "data": {
+              "name": "Resultado piloto",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Positivo",
+                  "payoff": "0",
+                  "probability": "0.6"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Decision (piloto positivo)",
+                    "type": "decision"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Lanzar",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Mercado (piloto positivo)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Exito comercial",
+                              "payoff": "220000",
+                              "probability": "0.85"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Exito",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Fracaso comercial",
+                              "payoff": "-90000",
+                              "probability": "0.15"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Fracaso",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "No lanzar",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "No lanzar",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "data": {
+                  "name": "Negativo",
+                  "payoff": "0",
+                  "probability": "0.4"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Decision (piloto negativo)",
+                    "type": "decision"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Lanzar",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Mercado (piloto negativo)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Exito comercial",
+                              "payoff": "220000",
+                              "probability": "0.25"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Exito",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Fracaso comercial",
+                              "payoff": "-90000",
+                              "probability": "0.75"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Fracaso",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "No lanzar",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "No lanzar",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "texts": [],
+  "edges": [],
+  "layouts": {
+    "default": {
+      "nodeSize": 22,
+      "edgeSlantWidthMax": 0,
+      "gridHeight": 75,
+      "gridWidth": 150
+    }
+  },
+  "diagramTitle": "Ejercicio 4 - Desarrollo de Software Empresarial",
+  "description": ""
+}

@@ -1,0 +1,97 @@
+{
+  "SilverDecisions": "1.1.0",
+  "code": "",
+  "expressionsDefinitions": [],
+  "name": "Ejercicio 2 - Automatizacion Industrial",
+  "trees": [
+    {
+      "data": {
+        "name": "",
+        "type": "decision"
+      },
+      "childEdges": [
+        {
+          "data": {
+            "name": "Automatizar",
+            "payoff": "-15000"
+          },
+          "childNode": {
+            "data": {
+              "name": "Productividad",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Alta productividad",
+                  "payoff": "120000",
+                  "probability": "0.5"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Alta productividad",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Productividad media",
+                  "payoff": "45000",
+                  "probability": "0.3"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Productividad media",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Fallas tecnicas",
+                  "payoff": "-70000",
+                  "probability": "0.2"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Fallas tecnicas",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "data": {
+            "name": "No automatizar",
+            "payoff": "28000"
+          },
+          "childNode": {
+            "data": {
+              "name": "Ganancia estable",
+              "type": "terminal"
+            },
+            "childEdges": []
+          }
+        }
+      ]
+    }
+  ],
+  "texts": [],
+  "edges": [],
+  "layouts": {
+    "default": {
+      "nodeSize": 22,
+      "edgeSlantWidthMax": 0,
+      "gridHeight": 75,
+      "gridWidth": 150
+    }
+  },
+  "diagramTitle": "Ejercicio 2 - Automatizacion Industrial",
+  "description": ""
+}

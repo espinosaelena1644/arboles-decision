@@ -1,0 +1,447 @@
+{
+  "SilverDecisions": "1.1.0",
+  "code": "",
+  "expressionsDefinitions": [],
+  "name": "Ejercicio 6 - Cadena de Restaurantes",
+  "trees": [
+    {
+      "data": {
+        "name": "",
+        "type": "decision"
+      },
+      "childEdges": [
+        {
+          "data": {
+            "name": "Sede grande",
+            "payoff": "0"
+          },
+          "childNode": {
+            "data": {
+              "name": "Mercado sede grande",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Alta demanda",
+                  "payoff": "500000",
+                  "probability": "0.5"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Alta demanda",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Demanda media",
+                  "payoff": "180000",
+                  "probability": "0.3"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Demanda media",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Baja demanda",
+                  "payoff": "-250000",
+                  "probability": "0.2"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Baja demanda",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "data": {
+            "name": "Sede pequeña",
+            "payoff": "0"
+          },
+          "childNode": {
+            "data": {
+              "name": "Mercado sede pequeña",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Alta demanda",
+                  "payoff": "220000",
+                  "probability": "0.5"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Alta demanda",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Demanda media",
+                  "payoff": "90000",
+                  "probability": "0.3"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Demanda media",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Baja demanda",
+                  "payoff": "-40000",
+                  "probability": "0.2"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Baja demanda",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "data": {
+            "name": "No expandirse",
+            "payoff": "0"
+          },
+          "childNode": {
+            "data": {
+              "name": "Sin expansion",
+              "type": "terminal"
+            },
+            "childEdges": []
+          }
+        },
+        {
+          "data": {
+            "name": "Contratar consultora",
+            "payoff": "-25000"
+          },
+          "childNode": {
+            "data": {
+              "name": "Informe consultora",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Favorable",
+                  "payoff": "0",
+                  "probability": "0.668"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Decision (informe favorable)",
+                    "type": "decision"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Sede grande",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Mercado (consultora fav)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Alta demanda",
+                              "payoff": "500000",
+                              "probability": "0.5839"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Alta demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Demanda media",
+                              "payoff": "180000",
+                              "probability": "0.3503"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Demanda media",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Baja demanda",
+                              "payoff": "-250000",
+                              "probability": "0.0659"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Baja demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "Sede pequeña",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Mercado pequeña (consultora fav)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Alta demanda",
+                              "payoff": "220000",
+                              "probability": "0.5839"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Alta demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Demanda media",
+                              "payoff": "90000",
+                              "probability": "0.3503"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Demanda media",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Baja demanda",
+                              "payoff": "-40000",
+                              "probability": "0.0659"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Baja demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "No expandirse",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Sin expansion",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "data": {
+                  "name": "Desfavorable",
+                  "payoff": "0",
+                  "probability": "0.332"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Decision (informe desfavorable)",
+                    "type": "decision"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Sede grande",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Mercado (consultora des)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Alta demanda",
+                              "payoff": "500000",
+                              "probability": "0.3313"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Alta demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Demanda media",
+                              "payoff": "180000",
+                              "probability": "0.1988"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Demanda media",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Baja demanda",
+                              "payoff": "-250000",
+                              "probability": "0.4699"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Baja demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "Sede pequeña",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Mercado pequeña (consultora des)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Alta demanda",
+                              "payoff": "220000",
+                              "probability": "0.3313"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Alta demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Demanda media",
+                              "payoff": "90000",
+                              "probability": "0.1988"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Demanda media",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Baja demanda",
+                              "payoff": "-40000",
+                              "probability": "0.4699"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Baja demanda",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "No expandirse",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Sin expansion",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "texts": [],
+  "edges": [],
+  "layouts": {
+    "default": {
+      "nodeSize": 22,
+      "edgeSlantWidthMax": 0,
+      "gridHeight": 75,
+      "gridWidth": 150
+    }
+  },
+  "diagramTitle": "Ejercicio 6 - Cadena de Restaurantes",
+  "description": ""
+}

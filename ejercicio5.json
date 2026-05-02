@@ -1,0 +1,279 @@
+{
+  "SilverDecisions": "1.1.0",
+  "code": "",
+  "expressionsDefinitions": [],
+  "name": "Ejercicio 5 - Inversion en Energia Renovable",
+  "trees": [
+    {
+      "data": {
+        "name": "",
+        "type": "decision"
+      },
+      "childEdges": [
+        {
+          "data": {
+            "name": "Invertir",
+            "payoff": "0"
+          },
+          "childNode": {
+            "data": {
+              "name": "Sector energetico",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Crecimiento alto",
+                  "payoff": "300000",
+                  "probability": "0.35"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Crecimiento alto",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Crecimiento moderado",
+                  "payoff": "120000",
+                  "probability": "0.4"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Crecimiento moderado",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              },
+              {
+                "data": {
+                  "name": "Crisis energetica",
+                  "payoff": "-150000",
+                  "probability": "0.25"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Crisis energetica",
+                    "type": "terminal"
+                  },
+                  "childEdges": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "data": {
+            "name": "No invertir",
+            "payoff": "40000"
+          },
+          "childNode": {
+            "data": {
+              "name": "Ganancia segura",
+              "type": "terminal"
+            },
+            "childEdges": []
+          }
+        },
+        {
+          "data": {
+            "name": "Comprar informe",
+            "payoff": "-18000"
+          },
+          "childNode": {
+            "data": {
+              "name": "Resultado informe",
+              "type": "chance"
+            },
+            "childEdges": [
+              {
+                "data": {
+                  "name": "Positivo",
+                  "payoff": "0",
+                  "probability": "0.65"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Decision (informe positivo)",
+                    "type": "decision"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Invertir",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Sector (informe positivo)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Crecimiento alto",
+                              "payoff": "300000",
+                              "probability": "0.4308"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Crecimiento alto",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Crecimiento moderado",
+                              "payoff": "120000",
+                              "probability": "0.4923"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Crecimiento moderado",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Crisis energetica",
+                              "payoff": "-150000",
+                              "probability": "0.0769"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Crisis energetica",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "No invertir",
+                        "payoff": "40000"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Ganancia segura",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "data": {
+                  "name": "Negativo",
+                  "payoff": "0",
+                  "probability": "0.35"
+                },
+                "childNode": {
+                  "data": {
+                    "name": "Decision (informe negativo)",
+                    "type": "decision"
+                  },
+                  "childEdges": [
+                    {
+                      "data": {
+                        "name": "Invertir",
+                        "payoff": "0"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Sector (informe negativo)",
+                          "type": "chance"
+                        },
+                        "childEdges": [
+                          {
+                            "data": {
+                              "name": "Crecimiento alto",
+                              "payoff": "300000",
+                              "probability": "0.2"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Crecimiento alto",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Crecimiento moderado",
+                              "payoff": "120000",
+                              "probability": "0.2286"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Crecimiento moderado",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          },
+                          {
+                            "data": {
+                              "name": "Crisis energetica",
+                              "payoff": "-150000",
+                              "probability": "0.5714"
+                            },
+                            "childNode": {
+                              "data": {
+                                "name": "Crisis energetica",
+                                "type": "terminal"
+                              },
+                              "childEdges": []
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "data": {
+                        "name": "No invertir",
+                        "payoff": "40000"
+                      },
+                      "childNode": {
+                        "data": {
+                          "name": "Ganancia segura",
+                          "type": "terminal"
+                        },
+                        "childEdges": []
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "texts": [],
+  "edges": [],
+  "layouts": {
+    "default": {
+      "nodeSize": 22,
+      "edgeSlantWidthMax": 0,
+      "gridHeight": 75,
+      "gridWidth": 150
+    }
+  },
+  "diagramTitle": "Ejercicio 5 - Inversion en Energia Renovable",
+  "description": ""
+}
